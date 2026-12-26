@@ -1,0 +1,13 @@
+{
+  "url": "http://127.0.0.1:8765/search.php",
+  "permission_note": "Own local test server with invented data",
+  "purpose": "Self-test",
+  "form": {"selector": "form"},
+  "params": {"city": ["Delhi", "Pune"]},
+  "row": "#results tbody tr",
+  "columns": {"name": "td:nth-of-type(1)", "profile_url": "td:nth-of-type(1) a@href", "role": "td:nth-of-type(2)", "city": "td:nth-of-type(3)"},
+  "unique_by": ["profile_url"],
+  "pagination": {"type": "next_link", "selector": "a.next"},
+  "detail": {"link_column": "profile_url", "columns": {"registration_no": ".reg", "about": ".about"}},
+  "delay_seconds": 0
+}

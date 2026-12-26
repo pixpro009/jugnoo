@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jugnoo"
+version = "1.0.0"
+description = "Polite, resumable scraper that turns public web listings into clean CSV or Excel."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["requests>=2.31", "beautifulsoup4>=4.12", "lxml>=5", "pandas>=2.0", "openpyxl>=3.1"]
+
+[project.scripts]
+jugnoo-scrape = "jugnoo_scrape:main"
+jugnoo-filter = "jugnoo_filter:main"
+
+[tool.setuptools]
+package-dir = {"" = "scripts"}
+py-modules = ["jugnoo_scrape", "jugnoo_filter"]
