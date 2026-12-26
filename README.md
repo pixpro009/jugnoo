@@ -26,7 +26,7 @@ You are responsible for checking a site's terms and the privacy law that applies
 You need Python 3.9 or later.
 
 ```bash
-pip install git+https://github.com/aartist1028/jugnoo.git
+pip install git+https://github.com/pixpro009/jugnoo.git
 ```
 
 ### As a Claude skill
@@ -34,7 +34,7 @@ pip install git+https://github.com/aartist1028/jugnoo.git
 For Claude Code:
 
 ```bash
-git clone https://github.com/aartist1028/jugnoo.git ~/.claude/skills/jugnoo
+git clone https://github.com/pixpro009/jugnoo.git ~/.claude/skills/jugnoo
 cd ~/.claude/skills/jugnoo && pip install -r requirements.txt
 ```
 
@@ -45,7 +45,7 @@ Then ask Claude: "Use Jugnoo to turn this course list into Excel", with the link
 The repository includes a practice website with 60 invented people. It runs only on your computer and needs PHP.
 
 ```bash
-git clone https://github.com/aartist1028/jugnoo.git && cd jugnoo
+git clone https://github.com/pixpro009/jugnoo.git && cd jugnoo
 pip install .
 bash scripts/start_test_server.sh
 ```
