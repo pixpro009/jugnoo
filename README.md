@@ -107,6 +107,12 @@ python3 scripts/selftest.py
 
 This runs 11 checks against the practice site and touches no outside website.
 
+## Contribute and report problems
+
+- [How to contribute](CONTRIBUTING.md)
+- [Security policy](SECURITY.md): please report security problems by email, not in an issue
+- [Code of conduct](CODE_OF_CONDUCT.md)
+
 ## Licence
 
 MIT, by Manish Thakur ([Pixels to Product](https://pixels-to-product.vercel.app/)). Some reference notes come from other open projects under MIT and Apache-2.0. See [licenses/SOURCES.md](licenses/SOURCES.md).
