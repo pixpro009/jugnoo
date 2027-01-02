@@ -1,0 +1,30 @@
+name: Something does not work
+description: Report a bug in Jugnoo
+body:
+  - type: markdown
+    attributes:
+      value: Issues are public. Remove private details and collected records first.
+  - type: textarea
+    id: command
+    attributes:
+      label: The command you ran
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: message
+    attributes:
+      label: What happened, and what did you expect?
+      description: Paste the full message and the exit code if you have it.
+    validations:
+      required: true
+  - type: textarea
+    id: config
+    attributes:
+      label: Your config file
+      render: json
+  - type: input
+    id: version
+    attributes:
+      label: Python version and computer
+      placeholder: Python 3.12, macOS

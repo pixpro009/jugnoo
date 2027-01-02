@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security problem
+    url: https://github.com/pixpro009/jugnoo/blob/main/SECURITY.md
+    about: Please do not write security problems in a public issue. This page tells you what to do.
